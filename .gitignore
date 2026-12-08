@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+results/quick*/
+*.tmp
+*_log.txt
+deney_sonuclari.pdf
+3_github_gonder.bat

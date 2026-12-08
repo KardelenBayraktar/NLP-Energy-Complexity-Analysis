@@ -1,0 +1,15 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.9",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "cpu_cores": 10,
+  "ram_gb": 31.8,
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "vram_gb": 12.0,
+  "cuda": "12.6",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.26.0",
+  "datasets": "5.2.0",
+  "codecarbon": "3.3.3",
+  "scikit-learn": "1.9.1"
+}

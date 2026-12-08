@@ -1,0 +1,9 @@
+transformers>=4.45
+datasets>=2.20
+codecarbon>=2.5
+psutil
+nvidia-ml-py
+scikit-learn
+pandas
+matplotlib
+sentencepiece
